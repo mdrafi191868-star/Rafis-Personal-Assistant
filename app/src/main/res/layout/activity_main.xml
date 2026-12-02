@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F172A"
+    android:padding="16dp">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/chatDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="রাফিস পার্সোনাল অ্যাসিস্ট্যান্ট: হ্যালো রাফি! আমি আপনার অফলাইন পার্সোনাল অ্যাসিস্ট্যান্ট। নিচে লিখুন অথবা ভয়েস বাটনে চাপ দিয়ে বলুন 'Lock the phone'।"
+            android:textColor="#F8FAFC"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"/>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/inputBox"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:hint="এখানে লিখুন..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"
+            android:background="#1E293B"
+            android:paddingHorizontal="16dp"/>
+
+        <Button
+            android:id="@+id/sendBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="Send"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#10B981"/>
+
+        <Button
+            android:id="@+id/micBtn"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:text="🎤"
+            android:textSize="20sp"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#3B82F6"/>
+    </LinearLayout>
+</LinearLayout>
